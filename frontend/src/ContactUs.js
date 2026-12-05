@@ -75,7 +75,7 @@ const ContactUs = () => {
             Telangana - 506151
           </p>
 
-          <p><strong>Phone:</strong> +91 4049471616</p>
+          <p><strong>Phone:</strong> +91 8019526269</p>
           <p><strong>Email:</strong> <a href="mailto:info@vikahrubbers.com" style={{ textDecoration: 'none' }}>info@vikahrubbers.com</a></p>
 
           <h3>Business Hours</h3>
